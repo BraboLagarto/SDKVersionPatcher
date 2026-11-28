@@ -1,4 +1,4 @@
-The plugin looks for files inside .\D3D12 in the game's work folder, fetches its version and feeds to SETSDKVersion before the game can load any D3D12 devices.
+The plugin looks for files inside .\D3D12 in the game's work folder, fetches its version and feeds it to SETSDKVersion before the game can load any D3D12 devices.
 
 For now the plugin is hardcoded to look only inside go in .\D3D12 and nowhere else.
 
